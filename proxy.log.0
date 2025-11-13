@@ -1,0 +1,176 @@
+19:13:37 [INFO] Using standard Java JCE cipher.
+19:13:37 [INFO] Using standard Java compressor.
+19:13:37 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.5-SNAPSHOT:5916f08:2007
+19:13:37 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules\cmd_alert.jar, provider=JenkinsModuleSource())
+19:13:37 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules\cmd_find.jar, provider=JenkinsModuleSource())
+19:13:37 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules\cmd_list.jar, provider=JenkinsModuleSource())
+19:13:37 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules\cmd_send.jar, provider=JenkinsModuleSource())
+19:13:37 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules\cmd_server.jar, provider=JenkinsModuleSource())
+19:13:37 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules\reconnect_yaml.jar, provider=JenkinsModuleSource())
+19:13:37 [INFO] Attempting to update plugin from null to ModuleVersion(build=2007, git=5916f08)
+19:13:37 [INFO] Attempting to Jenkins download module cmd_alert v2007
+19:13:38 [INFO] Download complete
+19:13:38 [INFO] Attempting to update plugin from null to ModuleVersion(build=2007, git=5916f08)
+19:13:38 [INFO] Attempting to Jenkins download module cmd_find v2007
+19:13:38 [INFO] Download complete
+19:13:38 [INFO] Attempting to update plugin from null to ModuleVersion(build=2007, git=5916f08)
+19:13:38 [INFO] Attempting to Jenkins download module cmd_list v2007
+19:13:38 [INFO] Download complete
+19:13:38 [INFO] Attempting to update plugin from null to ModuleVersion(build=2007, git=5916f08)
+19:13:38 [INFO] Attempting to Jenkins download module cmd_send v2007
+19:13:38 [INFO] Download complete
+19:13:38 [INFO] Attempting to update plugin from null to ModuleVersion(build=2007, git=5916f08)
+19:13:38 [INFO] Attempting to Jenkins download module cmd_server v2007
+19:13:39 [INFO] Download complete
+19:13:39 [INFO] Attempting to update plugin from null to ModuleVersion(build=2007, git=5916f08)
+19:13:39 [INFO] Attempting to Jenkins download module reconnect_yaml v2007
+19:13:39 [INFO] Download complete
+19:13:39 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [WARNING] Forced host server pvp is not defined
+19:13:39 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:13:39 [INFO] Listening on /0.0.0.0:25577
+19:14:10 [INFO] Closing listener [id: 0x1c12c653, L:/[0:0:0:0:0:0:0:0]:25577]
+19:14:10 [INFO] Closing pending connections
+19:14:10 [INFO] Disconnecting 0 connections
+19:14:11 [INFO] Saving reconnect locations
+19:14:11 [INFO] Disabling plugins
+19:14:11 [INFO] Closing IO threads
+19:14:25 [INFO] Using standard Java JCE cipher.
+19:14:25 [INFO] Using standard Java compressor.
+19:14:25 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.5-SNAPSHOT:5916f08:2007
+19:14:25 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules\cmd_alert.jar, provider=JenkinsModuleSource())
+19:14:25 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules\cmd_find.jar, provider=JenkinsModuleSource())
+19:14:25 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules\cmd_list.jar, provider=JenkinsModuleSource())
+19:14:25 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules\cmd_send.jar, provider=JenkinsModuleSource())
+19:14:25 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules\cmd_server.jar, provider=JenkinsModuleSource())
+19:14:25 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules\reconnect_yaml.jar, provider=JenkinsModuleSource())
+19:14:25 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:25 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:25 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:26 [INFO] [EaglercraftXServer] Loading EaglercraftXServer 1.0.8...
+19:14:26 [INFO] [EaglercraftXServer] (Platform: BungeeCord)
+19:14:26 [INFO] [EaglercraftXServer] Config file was updated: C:\Users\gerav\OneDrive\Desktop\Server\plugins\EaglercraftXServer\settings.yml
+19:14:26 [INFO] [EaglercraftXServer] Config file was updated: C:\Users\gerav\OneDrive\Desktop\Server\plugins\EaglercraftXServer\listeners.yml
+19:14:26 [INFO] [EaglercraftXServer] Config file was updated: C:\Users\gerav\OneDrive\Desktop\Server\plugins\EaglercraftXServer\supervisor.yml
+19:14:26 [INFO] [EaglercraftXServer] Config file was updated: C:\Users\gerav\OneDrive\Desktop\Server\plugins\EaglercraftXServer\ice_servers.yml
+19:14:26 [INFO] [EaglercraftXServer] Config file was updated: C:\Users\gerav\OneDrive\Desktop\Server\plugins\EaglercraftXServer\pause_menu.yml
+19:14:26 [INFO] [EaglercraftXServer] Server Name: "EaglercraftXServer"
+19:14:26 [SEVERE] [EaglercraftXServer] Could not load server icon: server-icon.png
+javax.imageio.IIOException: Can't read input file!
+	at java.desktop/javax.imageio.ImageIO.read(ImageIO.java:1308)
+	at net.lax1dude.eaglercraft.backend.server.base.ServerIconLoader.loadServerIcon(ServerIconLoader.java:112)
+	at net.lax1dude.eaglercraft.backend.server.base.ServerIconLoader$1.loadServerIcon(ServerIconLoader.java:51)
+	at net.lax1dude.eaglercraft.backend.server.base.EaglerListener.<init>(EaglerListener.java:90)
+	at net.lax1dude.eaglercraft.backend.server.base.EaglerListener.<init>(EaglerListener.java:58)
+	at net.lax1dude.eaglercraft.backend.server.base.EaglerXServer.loadProxying(EaglerXServer.java:355)
+	at net.lax1dude.eaglercraft.backend.server.base.EaglerXServer.load(EaglerXServer.java:339)
+	at net.lax1dude.eaglercraft.backend.server.bungee.PlatformPluginBungee.onLoad(PlatformPluginBungee.java:229)
+	at net.md_5.bungee.api.plugin.PluginManager.enablePlugin(PluginManager.java:363)
+	at net.md_5.bungee.api.plugin.PluginManager.loadPlugins(PluginManager.java:269)
+	at net.md_5.bungee.BungeeCord.start(BungeeCord.java:289)
+	at net.md_5.bungee.BungeeCordLauncher.main(BungeeCordLauncher.java:69)
+	at net.md_5.bungee.Bootstrap.main(Bootstrap.java:15)
+19:14:26 [INFO] Loaded plugin EaglercraftXServer version 1.0.8 by lax1dude
+19:14:26 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:26 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:26 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:26 [WARNING] Forced host server pvp is not defined
+19:14:26 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:26 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:26 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:26 [INFO] [EaglercraftXServer] Enabling EaglercraftXServer 1.0.8...
+19:14:26 [INFO] [EaglercraftXServer] Connecting to skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
+19:14:26 [INFO] [EaglercraftXServer] Connected to skin cache database successfully!
+19:14:26 [INFO] Enabled plugin EaglercraftXServer version 1.0.8 by lax1dude
+19:14:26 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:26 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:26 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:14:26 [INFO] [EaglercraftXServer] Listener "listener0" injected into channel [id: 0x9fdb7120, L:/[0:0:0:0:0:0:0:0]:25577] successfully (Generic Netty method)
+19:14:26 [INFO] Listening on /0.0.0.0:25577
+19:14:27 [INFO] [EaglercraftXServer] Refreshed update certificate: https://eaglercraft.com/backup.cert
+19:14:27 [INFO] [EaglercraftXServer] You are running the latest version of EaglerXServer
+19:14:27 [INFO] [EaglercraftXServer] Refreshed update certificate: https://deev.is/eagler/backup.cert
+19:21:28 [INFO] Closing listener [id: 0x9fdb7120, L:/[0:0:0:0:0:0:0:0]:25577]
+19:21:28 [INFO] Closing pending connections
+19:21:28 [INFO] Disconnecting 0 connections
+19:21:29 [INFO] Saving reconnect locations
+19:21:29 [INFO] Disabling plugins
+19:21:29 [INFO] [EaglercraftXServer] Disabling EaglercraftXServer 1.0.8...
+19:21:29 [INFO] [EaglercraftXServer] Disconnecting from skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
+19:21:29 [INFO] [EaglercraftXServer] Disconnected from skin cache database successfully!
+19:21:29 [INFO] Closing IO threads
+19:22:24 [INFO] Using standard Java JCE cipher.
+19:22:24 [INFO] Using standard Java compressor.
+19:22:24 [INFO] Enabled BungeeCord version git:BungeeCord-Bootstrap:1.21-R0.5-SNAPSHOT:5916f08:2007
+19:22:24 [INFO] Discovered module: ModuleSpec(name=cmd_alert, file=modules\cmd_alert.jar, provider=JenkinsModuleSource())
+19:22:24 [INFO] Discovered module: ModuleSpec(name=cmd_find, file=modules\cmd_find.jar, provider=JenkinsModuleSource())
+19:22:24 [INFO] Discovered module: ModuleSpec(name=cmd_list, file=modules\cmd_list.jar, provider=JenkinsModuleSource())
+19:22:24 [INFO] Discovered module: ModuleSpec(name=cmd_send, file=modules\cmd_send.jar, provider=JenkinsModuleSource())
+19:22:24 [INFO] Discovered module: ModuleSpec(name=cmd_server, file=modules\cmd_server.jar, provider=JenkinsModuleSource())
+19:22:24 [INFO] Discovered module: ModuleSpec(name=reconnect_yaml, file=modules\reconnect_yaml.jar, provider=JenkinsModuleSource())
+19:22:24 [INFO] Loaded plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:24 [INFO] Loaded plugin cmd_find version git:cmd_find:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:24 [INFO] Loaded plugin cmd_server version git:cmd_server:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:25 [INFO] [EaglercraftXServer] Loading EaglercraftXServer 1.0.8...
+19:22:25 [INFO] [EaglercraftXServer] (Platform: BungeeCord)
+19:22:25 [INFO] [EaglercraftXServer] Server Name: "EaglercraftXServer"
+19:22:25 [SEVERE] [EaglercraftXServer] Could not load server icon: server-icon.png
+javax.imageio.IIOException: Can't read input file!
+	at java.desktop/javax.imageio.ImageIO.read(ImageIO.java:1308)
+	at net.lax1dude.eaglercraft.backend.server.base.ServerIconLoader.loadServerIcon(ServerIconLoader.java:112)
+	at net.lax1dude.eaglercraft.backend.server.base.ServerIconLoader$1.loadServerIcon(ServerIconLoader.java:51)
+	at net.lax1dude.eaglercraft.backend.server.base.EaglerListener.<init>(EaglerListener.java:90)
+	at net.lax1dude.eaglercraft.backend.server.base.EaglerListener.<init>(EaglerListener.java:58)
+	at net.lax1dude.eaglercraft.backend.server.base.EaglerXServer.loadProxying(EaglerXServer.java:355)
+	at net.lax1dude.eaglercraft.backend.server.base.EaglerXServer.load(EaglerXServer.java:339)
+	at net.lax1dude.eaglercraft.backend.server.bungee.PlatformPluginBungee.onLoad(PlatformPluginBungee.java:229)
+	at net.md_5.bungee.api.plugin.PluginManager.enablePlugin(PluginManager.java:363)
+	at net.md_5.bungee.api.plugin.PluginManager.loadPlugins(PluginManager.java:269)
+	at net.md_5.bungee.BungeeCord.start(BungeeCord.java:289)
+	at net.md_5.bungee.BungeeCordLauncher.main(BungeeCordLauncher.java:69)
+	at net.md_5.bungee.Bootstrap.main(Bootstrap.java:15)
+19:22:25 [INFO] Loaded plugin EaglercraftXServer version 1.0.8 by lax1dude
+19:22:25 [INFO] Loaded plugin cmd_alert version git:cmd_alert:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:25 [INFO] Loaded plugin cmd_send version git:cmd_send:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:25 [INFO] Loaded plugin cmd_list version git:cmd_list:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:25 [WARNING] Forced host server pvp is not defined
+19:22:25 [INFO] Enabled plugin reconnect_yaml version git:reconnect_yaml:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:25 [INFO] Enabled plugin cmd_find version git:cmd_find:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:25 [INFO] Enabled plugin cmd_server version git:cmd_server:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:25 [INFO] [EaglercraftXServer] Enabling EaglercraftXServer 1.0.8...
+19:22:25 [INFO] [EaglercraftXServer] Connecting to skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
+19:22:25 [INFO] [EaglercraftXServer] Connected to skin cache database successfully!
+19:22:25 [INFO] Enabled plugin EaglercraftXServer version 1.0.8 by lax1dude
+19:22:25 [INFO] Enabled plugin cmd_alert version git:cmd_alert:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:25 [INFO] Enabled plugin cmd_send version git:cmd_send:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:25 [INFO] Enabled plugin cmd_list version git:cmd_list:1.21-R0.5-SNAPSHOT:5916f08:2007 by SpigotMC
+19:22:25 [INFO] [EaglercraftXServer] Listener "listener0" injected into channel [id: 0x5ace4cdc, L:/[0:0:0:0:0:0:0:0]:25577] successfully (Generic Netty method)
+19:22:25 [INFO] Listening on /0.0.0.0:25577
+19:22:25 [INFO] [EaglercraftXServer] Reloaded certificate: C:\Users\gerav\OneDrive\Desktop\Server\plugins\EaglercraftXServer\eagcert\$dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+19:22:25 [WARNING] [EaglercraftXServer] Update certificate was loaded: $dl.34268c6e7b2a2336a2821b0171d290d6dd455cba.cert
+19:22:26 [INFO] [EaglercraftXServer] Refreshed update certificate: https://eaglercraft.com/backup.cert
+19:22:26 [INFO] [EaglercraftXServer] You are running the latest version of EaglerXServer
+19:22:26 [INFO] [EaglercraftXServer] Refreshed update certificate: https://deev.is/eagler/backup.cert
+19:22:51 [INFO] [/127.0.0.1:51387] <-> InitialHandler has connected
+19:22:52 [INFO] [___] <-> ServerConnector [lobby] has connected
+19:23:15 [INFO] [___] -> UpstreamBridge has disconnected
+19:23:15 [INFO] [___] <-> DownstreamBridge <-> [lobby] has disconnected
+19:25:50 [INFO] Closing listener [id: 0x5ace4cdc, L:/[0:0:0:0:0:0:0:0]:25577]
+19:25:50 [INFO] Closing pending connections
+19:25:50 [INFO] Disconnecting 0 connections
+19:25:50 [INFO] Saving reconnect locations
+19:25:50 [INFO] Disabling plugins
+19:25:50 [INFO] [EaglercraftXServer] Disabling EaglercraftXServer 1.0.8...
+19:25:50 [INFO] [EaglercraftXServer] Disconnecting from skin cache database "jdbc:sqlite:eagler_skins_cache.db"...
+19:25:50 [INFO] [EaglercraftXServer] Disconnected from skin cache database successfully!
+19:25:50 [INFO] Closing IO threads
